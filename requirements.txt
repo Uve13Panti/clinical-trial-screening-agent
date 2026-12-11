@@ -1,0 +1,10 @@
+# Dependencias de main.py, models.py y herramientas.py (las mismas que indicaba el README original).
+# No estaban fijadas en el proyecto entregado. Se comprobó que con las versiones recientes
+# (langgraph 1.3, langchain-openai 1.8, langchain-core 1.9, pydantic 2.14, Python 3.13)
+# main.py se importa y el grafo se compila correctamente.
+langgraph
+langchain-openai
+langchain-core
+pydantic
+requests
+typing-extensions
